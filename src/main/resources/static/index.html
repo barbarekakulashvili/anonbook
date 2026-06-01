@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anonbook</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f4f6fb;
+        }
+
+        header {
+            background: #3f51b5;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .top-btn {
+            display: block;
+            margin: 15px auto;
+            background: #2196f3;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        #posts {
+            width: 60%;
+            margin: auto;
+        }
+
+        .post {
+            background: white;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            position: relative;
+        }
+
+        .post img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .view-btn {
+            position: absolute;
+            right: 10px;
+            top: 10px;
+            background: white;
+            border: 1px solid #3f51b5;
+            color: #3f51b5;
+            padding: 5px 10px;
+            border-radius: 8px;
+            font-size: 12px;
+        }
+
+        small {
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>ANONBOOK</header>
+
+<button class="top-btn" onclick="window.location.href='post.html'">
+    Add Post
+</button>
+
+<div id="posts"></div>
+
+<script src="index.js"></script>
+
+</body>
+</html>
